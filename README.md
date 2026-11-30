@@ -15,11 +15,11 @@ My one-person company is [Kousen IT, Inc.](http://www.kousenit.com). I say "Kous
 
 ## Recent newsletters
 <!-- NEWSLETTERS:START -->
+- [Tftjs: Claude apps, the Wrap app, the Limits of Vibe coding, Trinity football is over, and the usual Social Media Posts](https://kenkousen.substack.com/p/tftjs-claude-apps-the-wrap-app-the)
 - [Tftjs: Gemini 4 Neon, James Bond, Trinity football, and the usual Social Media Posts](https://kenkousen.substack.com/p/tftjs-gemini-4-neon-james-bond-trinity)
 - [Tales from the jar side: NVIDIA chaos, AI companies naming things, Trinity football, and the usual Social Media posts](https://kenkousen.substack.com/p/tales-from-the-jar-side-nvidia-chaos)
 - [Tales from the jar side: The Midterms, Data Centers, Steph is still awesome, and the usual Social Media posts](https://kenkousen.substack.com/p/tales-from-the-jar-side-the-midterms)
 - [Tales from the jar side: Adventures in kerning, Walter Koenig, Patrick Stewart, Early voting, and the usual Social Media silliness](https://kenkousen.substack.com/p/tales-from-the-jar-side-adventures-6a2)
-- [Tales from the jar side: Claude Duet, JetBrains Air, a real Python, and the usual Social Media Posts](https://kenkousen.substack.com/p/tales-from-the-jar-side-claude-duet)
 <!-- NEWSLETTERS:END -->
 
 ## Recent blog posts
